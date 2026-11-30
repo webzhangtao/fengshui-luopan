@@ -23,8 +23,8 @@ A vector **comprehensive luopan (feng shui compass)** for San He study and field
 
 | 平台 | 文件 | 说明 |
 |------|------|------|
-| Windows | `综合罗盘-Windows.exe` | 单文件自包含，双击运行（需较新的 64 位 Windows） |
-| Android | `综合罗盘-Android.apk` | 直接安装（Android 10+ / API 29+） |
+| Windows | `Luopan-Windows.exe` / `Comprehensive-Luopan-Windows.exe` | 单文件自包含，双击运行（需较新的 64 位 Windows） |
+| Android | `Luopan-Android.apk` / `Comprehensive-Luopan-Android.apk` | 直接安装（Android 10+ / API 29+） |
 
 也可以在下方「Assets」中按文件名选择。本仓库**不提供源代码**，仅提供可执行安装包与使用说明。
 
@@ -78,12 +78,10 @@ Get the latest build from **[Releases](https://github.com/webzhangtao/fengshui-l
 
 | Platform | File | Notes |
 |----------|------|-------|
-| Windows | `Comprehensive-Luopan-Windows.exe` | Single-file, self-contained (64-bit Windows) |
-| Android | `Comprehensive-Luopan-Android.apk` | Sideload install (Android 10+ / API 29+) |
+| Windows | `Luopan-Windows.exe` / `Comprehensive-Luopan-Windows.exe` | Single-file, self-contained (64-bit Windows) |
+| Android | `Luopan-Android.apk` / `Comprehensive-Luopan-Android.apk` | Sideload install (Android 10+ / API 29+) |
 
 This repository ships **binaries and documentation only**—source code is not published.
-
-> File names on GitHub Releases may appear in Chinese (`综合罗盘-…`) and/or English (`Comprehensive-Luopan-…`). They are the same builds.
 
 ### Features
 
