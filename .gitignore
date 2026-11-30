@@ -23,3 +23,8 @@ obj/
 build/
 __pycache__/
 *.pdb
+
+release_assets/
+*.exe
+*.apk
+

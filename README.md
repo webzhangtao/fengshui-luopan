@@ -1,6 +1,7 @@
 # 综合罗盘 / Comprehensive Luopan
 
 **作者 Author：醒梦（Xing Meng）**  
+**联络 Contact QQ：1098674870**  
 **形态 Form：免费软件（Freeware）· 源码不公开 / Source code not open**  
 **平台 Platforms：Windows PC · Android**
 

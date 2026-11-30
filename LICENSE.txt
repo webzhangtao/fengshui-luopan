@@ -3,6 +3,7 @@ Freeware License / 免费软件使用许可
 
 Software: 综合罗盘 (Comprehensive Luopan)
 Author: 醒梦 (Xing Meng)
+Contact QQ: 1098674870
 Copyright (c) 2026 醒梦
 
 本软件以「免费软件（Freeware）」形式发布，源代码不公开。

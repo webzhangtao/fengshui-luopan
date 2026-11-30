@@ -7,4 +7,5 @@
 | 欢迎 Issue 反馈；不接受源码类 Pull Request | Issues welcome; source-code PRs are not accepted |
 | 官方下载请仅使用本仓库 Releases | Please download only from this repository’s Releases |
 
-作者 / Author：**醒梦（Xing Meng）**
+作者 / Author：**醒梦（Xing Meng）**  
+联络 / Contact QQ：**1098674870**
