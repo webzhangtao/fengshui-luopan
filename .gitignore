@@ -1,0 +1,25 @@
+# Local / OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.tmp
+*.log
+
+# Secrets / local paths
+local.properties
+*.keystore
+*.jks
+
+# IDE
+.idea/
+.vscode/
+*.user
+*.suo
+
+# Build leftovers (if any appear)
+bin/
+obj/
+.gradle/
+build/
+__pycache__/
+*.pdb

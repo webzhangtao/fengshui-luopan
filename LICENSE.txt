@@ -1,0 +1,48 @@
+Freeware License / 免费软件使用许可
+=====================================
+
+Software: 综合罗盘 (Comprehensive Luopan)
+Author: 醒梦 (Xing Meng)
+Copyright (c) 2026 醒梦
+
+本软件以「免费软件（Freeware）」形式发布，源代码不公开。
+This software is distributed as freeware. Source code is NOT open source.
+
+--------------------------------------------------
+中文条款
+--------------------------------------------------
+
+在遵守下列条件的前提下，您可以免费下载、安装并使用本软件（含 Windows 版与 Android 版）：
+
+1. 个人与学习使用：允许个人、学习、教学演示中免费使用。
+2. 署名保留：再分发安装包时，须保留作者「醒梦」署名及本许可文本，不得删除或篡改版权信息。
+3. 禁止商业转售：禁止将本软件或其安装包作为商品出售、捆绑收费，或用于任何收费分发。
+4. 禁止反向工程用于再发布：不得对本软件进行反编译、破解后改名再发布，或声称第三方为作者。
+5. 允许非商业转发：允许在注明作者与下载来源的前提下，非商业地转发官方发布的安装包。
+6. 无担保：本软件按「现状」提供，作者不对使用后果（含测量误差、设备兼容、数据损失等）承担法律责任。本软件仅供传统文化学习与辅助参考，不构成专业风水鉴定结论。
+
+如需商业授权、定制或合作，请联系作者。
+
+--------------------------------------------------
+English Terms
+--------------------------------------------------
+
+Subject to the following conditions, you may freely download, install, and use this software
+(Windows and Android editions):
+
+1. Personal & educational use: Free for personal study and instructional demonstration.
+2. Attribution: If you redistribute the official installers, you must keep the author credit
+   “醒梦 / Xing Meng” and this license text intact.
+3. No commercial resale: You may not sell the software or its installers, nor charge for
+   redistribution or bundling.
+4. No rebranded reverse engineering: You may not decompile/crack the software and republish
+   it under another name or claim authorship.
+5. Non-commercial sharing: You may share the official installers non-commercially if you
+   credit the author and point to the official download source.
+6. No warranty: Provided “AS IS”. The author is not liable for measurement error, device
+   incompatibility, data loss, or any consequential damages. This tool is for cultural study
+   and auxiliary reference only; it is not a professional feng shui certification.
+
+For commercial licensing, customization, or collaboration, please contact the author.
+
+All rights reserved, except the permissions expressly granted above.
